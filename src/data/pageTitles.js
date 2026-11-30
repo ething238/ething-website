@@ -1,5 +1,6 @@
 /** Shared route metadata for browser rendering, prerendering and sitemap generation. */
 export const pageTitles = {
+  "/blogs/sap-staff-augmentation": "SAP Staff Augmentation: Hire Remote SAP Consultants in India",
   "/blogs/salesforce-staff-augmentation": "Salesforce Staff Augmentation: Hire Offshore Developers from India",
   "/blogs/oracle-ebs-staffing": "Oracle EBS Staffing: Hire Offshore Consultants from India",
   "/blogs/hire-ai-developers-india": "How to Hire AI Developers from India: Cost, Skills & Process",
@@ -42,6 +43,7 @@ export const pageTitles = {
 }
 
 export const pageDescriptions = {
+  "/blogs/sap-staff-augmentation": "Explore SAP staff augmentation in India. Learn about consultant roles, required skills, hiring processes, engagement models, and cost factors.",
   "/blogs/salesforce-staff-augmentation": "Learn how Salesforce staff augmentation works, which roles to hire, and how to hire offshore Salesforce developers from India for your CRM projects.",
   "/blogs/oracle-ebs-staffing": "Explore Oracle staffing services in India. Hire Oracle EBS functional and technical consultants for implementation, upgrades, customization, and ongoing support.",
   "/blogs/hire-ai-developers-india": "Learn how to hire AI developers from India. Explore developer roles, essential skills, hiring models, and a step-by-step hiring process.",

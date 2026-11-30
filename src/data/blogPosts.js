@@ -1,5 +1,6 @@
 export const pythonBlogPath = '/blogs/hire-python-developers'
 export const aiHiringBlogPath = '/blogs/hire-ai-developers-india'
+export const sapBlogPath = '/blogs/sap-staff-augmentation'
 
 export const pythonBlogPost = {
   title: 'How to Hire Python Developers for Backend Projects',
@@ -20,6 +21,14 @@ export const aiHiringBlogPost = {
 }
 
 const staffingPosts = [
+  {
+    "title": "SAP Staff Augmentation: Hire Remote SAP Consultants in India",
+    "excerpt": "Explore SAP staff augmentation in India. Learn about consultant roles, required skills, hiring processes, engagement models, and cost factors.",
+    "author": "Ething Solutions Pvt. Ltd.",
+    "publishedAt": "2026-11-30T12:00:00+05:30",
+    "imageUrl": "/blog/sap-staffing-cover.jpg",
+    "link": sapBlogPath
+  },
   {
     "title": "Salesforce Staff Augmentation: Hire Offshore Developers from India",
     "excerpt": "Learn how Salesforce staff augmentation works, which roles to hire, and how to hire offshore Salesforce developers from India for your CRM projects.",

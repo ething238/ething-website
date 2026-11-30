@@ -23,7 +23,8 @@ import AiHiringBlogArticle from './pages/AiHiringBlogArticle.jsx'
 import BlogArticle from './components/BlogArticle.jsx'
 import salesforceArticle from './pages/salesforce-staff-augmentation-blog-article.html?raw'
 import oracleArticle from './pages/oracle-ebs-staffing-blog-article.html?raw'
-import { aiHiringBlogPath, pythonBlogPath } from './data/blogPosts.js'
+import sapArticle from './pages/sap-staffing-blog-article.html?raw'
+import { aiHiringBlogPath, pythonBlogPath, sapBlogPath } from './data/blogPosts.js'
 import Contact from './pages/Contact.jsx'
 import HireAiDevelopersRedirect from './pages/HireAiDevelopersRedirect.jsx'
 import HireDevelopersLanding from './pages/HireDevelopersLanding.jsx'
@@ -34,6 +35,7 @@ import { siteContent } from './data/siteContent.js'
 import { technologyLandingPages } from './data/technologyLandingPages.js'
 
 const staffingArticles = [
+  { path: sapBlogPath, markup: { __html: sapArticle } },
   { path: "/blogs/salesforce-staff-augmentation", markup: { __html: salesforceArticle } },
   { path: "/blogs/oracle-ebs-staffing", markup: { __html: oracleArticle } },
 ]
