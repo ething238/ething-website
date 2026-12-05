@@ -34,7 +34,7 @@ const staffingPosts = [
     "excerpt": "Learn how Salesforce staff augmentation works, which roles to hire, and how to hire offshore Salesforce developers from India for your CRM projects.",
     "author": "Ething Solutions Pvt. Ltd.",
     "publishedAt": "2026-11-28T12:00:00+05:30",
-    "imageUrl": "/salesforce/engineering-team-v4.webp",
+    "imageUrl": "/blog/salesforce-staff-augmentation-cover.jpg",
     "link": "/blogs/salesforce-staff-augmentation"
   },
   {
