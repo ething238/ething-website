@@ -42,7 +42,7 @@ const staffingPosts = [
     "excerpt": "Explore Oracle staffing services in India. Hire Oracle EBS functional and technical consultants for implementation, upgrades, customization, and ongoing support.",
     "author": "Ething Solutions Pvt. Ltd.",
     "publishedAt": "2026-11-28T12:00:00+05:30",
-    "imageUrl": "/blog/oracle-ebs-1.jpg",
+    "imageUrl": "/blog/oracle-ebs-staffing-cover.jpg",
     "link": "/blogs/oracle-ebs-staffing"
   }
 ]
