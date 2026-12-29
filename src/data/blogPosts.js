@@ -48,4 +48,13 @@ const staffingPosts = [
   }
 ]
 
-const oracleSupportBlogPost = {\n  title: 'Oracle EBS Support Services: What to Outsource Offshore',\n  excerpt: 'Discover which Oracle EBS support services businesses can outsource offshore, including functional support, technical maintenance, Apps DBA, patching, enhancements and help desk coverage.',\n  author: 'Ething Solutions Pvt. Ltd.',\n  publishedAt: '2026-12-29T12:00:00+05:30',\n  imageUrl: '/blog/oracle-ebs-1.jpg',\n  link: oracleSupportBlogPath,\n}\n\nexport const blogPosts = [...staffingPosts, oracleSupportBlogPost, aiHiringBlogPost, pythonBlogPost]
+const oracleSupportBlogPost = {
+  title: 'Oracle EBS Support Services: What to Outsource Offshore',
+  excerpt: 'Discover which Oracle EBS support services businesses can outsource offshore, including functional support, technical maintenance, Apps DBA, patching, enhancements and help desk coverage.',
+  author: 'Ething Solutions Pvt. Ltd.',
+  publishedAt: '2026-12-29T12:00:00+05:30',
+  imageUrl: '/blog/oracle-ebs-1.jpg',
+  link: oracleSupportBlogPath,
+}
+
+export const blogPosts = [...staffingPosts, oracleSupportBlogPost, aiHiringBlogPost, pythonBlogPost]
