@@ -1,6 +1,7 @@
 export const pythonBlogPath = '/blogs/hire-python-developers'
 export const aiHiringBlogPath = '/blogs/hire-ai-developers-india'
 export const sapBlogPath = '/blogs/sap-staff-augmentation'
+export const oracleSupportBlogPath = '/blogs/oracle-ebs-support-services'
 
 export const pythonBlogPost = {
   title: 'How to Hire Python Developers for Backend Projects',
@@ -47,4 +48,4 @@ const staffingPosts = [
   }
 ]
 
-export const blogPosts = [...staffingPosts, aiHiringBlogPost, pythonBlogPost]
+const oracleSupportBlogPost = {\n  title: 'Oracle EBS Support Services: What to Outsource Offshore',\n  excerpt: 'Discover which Oracle EBS support services businesses can outsource offshore, including functional support, technical maintenance, Apps DBA, patching, enhancements and help desk coverage.',\n  author: 'Ething Solutions Pvt. Ltd.',\n  publishedAt: '2026-12-29T12:00:00+05:30',\n  imageUrl: '/blog/oracle-ebs-1.jpg',\n  link: oracleSupportBlogPath,\n}\n\nexport const blogPosts = [...staffingPosts, oracleSupportBlogPost, aiHiringBlogPost, pythonBlogPost]

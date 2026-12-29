@@ -23,8 +23,9 @@ import AiHiringBlogArticle from './pages/AiHiringBlogArticle.jsx'
 import BlogArticle from './components/BlogArticle.jsx'
 import salesforceArticle from './pages/salesforce-staff-augmentation-blog-article.html?raw'
 import oracleArticle from './pages/oracle-ebs-staffing-blog-article.html?raw'
+import oracleSupportArticle from './pages/oracle-ebs-support-services-blog-article.html?raw'
 import sapArticle from './pages/sap-staffing-blog-article.html?raw'
-import { aiHiringBlogPath, pythonBlogPath, sapBlogPath } from './data/blogPosts.js'
+import { aiHiringBlogPath, pythonBlogPath, sapBlogPath, oracleSupportBlogPath } from './data/blogPosts.js'
 import Contact from './pages/Contact.jsx'
 import HireAiDevelopersRedirect from './pages/HireAiDevelopersRedirect.jsx'
 import HireDevelopersLanding from './pages/HireDevelopersLanding.jsx'
@@ -38,6 +39,7 @@ const staffingArticles = [
   { path: sapBlogPath, markup: { __html: sapArticle } },
   { path: "/blogs/salesforce-staff-augmentation", markup: { __html: salesforceArticle } },
   { path: "/blogs/oracle-ebs-staffing", markup: { __html: oracleArticle } },
+  { path: oracleSupportBlogPath, markup: { __html: oracleSupportArticle } },
 ]
 
 function ScrollToTopOnRoute() {
