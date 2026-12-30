@@ -53,7 +53,7 @@ const oracleSupportBlogPost = {
   excerpt: 'Discover which Oracle EBS support services businesses can outsource offshore, including functional support, technical maintenance, Apps DBA, patching, enhancements and help desk coverage.',
   author: 'Ething Solutions Pvt. Ltd.',
   publishedAt: '2026-12-29T12:00:00+05:30',
-  imageUrl: '/blog/oracle-ebs-1.jpg',
+  imageUrl: 'https://i.postimg.cc/7h6WW0Ly/1000620525.jpg',
   link: oracleSupportBlogPath,
 }
 
